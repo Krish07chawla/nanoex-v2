@@ -18,7 +18,7 @@ A full-stack trading classroom: an experienced trader teaches on **live NSE char
 
 <br/>
 
-<img src="docs/screenshots/trading-terminal.png" alt="NanoEX trading terminal with candlestick chart, indicators and a bracket order" width="100%"/>
+<img src="trading-terminal.png" alt="NanoEX trading terminal with candlestick chart, indicators and a bracket order" width="100%"/>
 
 </div>
 
@@ -46,19 +46,19 @@ Students usually learn trading from books and old charts, and beginners lose rea
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/screenshots/landing.png" alt="Landing page"/><br/><sub><b>Landing page.</b> A trader's note pinned to a support level on a live-style chart.</sub></td>
-    <td width="50%"><img src="docs/screenshots/live-classroom.png" alt="Live classroom"/><br/><sub><b>Live classroom.</b> A quiz from the trader and a support level drawn on the student's chart in real time.</sub></td>
+    <td width="50%"><img src="landing.png" alt="Landing page"/><br/><sub><b>Landing page.</b> A trader's note pinned to a support level on a live-style chart.</sub></td>
+    <td width="50%"><img src="live-classroom.png" alt="Live classroom"/><br/><sub><b>Live classroom.</b> A quiz from the trader and a support level drawn on the student's chart in real time.</sub></td>
   </tr>
   <tr>
-    <td><img src="docs/screenshots/journal.png" alt="Trading journal"/><br/><sub><b>Journal.</b> Performance metrics, equity curve and automatic trade reviews.</sub></td>
-    <td><img src="docs/screenshots/ai-coach.png" alt="AI coach"/><br/><sub><b>AI coach.</b> Answers using the student's own holdings and live indicators.</sub></td>
+    <td><img src="journal.png" alt="Trading journal"/><br/><sub><b>Journal.</b> Performance metrics, equity curve and automatic trade reviews.</sub></td>
+    <td><img src="ai-coach.png" alt="AI coach"/><br/><sub><b>AI coach.</b> Answers using the student's own holdings and live indicators.</sub></td>
   </tr>
   <tr>
-    <td><img src="docs/screenshots/student-overview.png" alt="Student overview"/><br/><sub><b>Student overview.</b> Account value, today's P&amp;L, open orders and holdings at live prices.</sub></td>
-    <td><img src="docs/screenshots/admin-accounts.png" alt="Admin batch account creation"/><br/><sub><b>Admin.</b> Create a whole class of students at once, funded and ready to log in.</sub></td>
+    <td><img src="student-overview.png" alt="Student overview"/><br/><sub><b>Student overview.</b> Account value, today's P&amp;L, open orders and holdings at live prices.</sub></td>
+    <td><img src="admin-accounts.png" alt="Admin batch account creation"/><br/><sub><b>Admin.</b> Create a whole class of students at once, funded and ready to log in.</sub></td>
   </tr>
   <tr>
-    <td colspan="2"><img src="docs/screenshots/light-mode.png" alt="Light mode"/><br/><sub><b>Light mode.</b> Every screen supports night and day themes.</sub></td>
+    <td colspan="2"><img src="light-mode.png" alt="Light mode"/><br/><sub><b>Light mode.</b> Every screen supports night and day themes.</sub></td>
   </tr>
 </table>
 
