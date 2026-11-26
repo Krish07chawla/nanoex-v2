@@ -176,7 +176,7 @@ npm install
 npm run dev
 ```
 
-Open [http://localhost:5173](https://nanoex.onrender.com/) and log in with the admin account from your `.env`.
+Open https://nanoex.onrender.com/ and log in with the admin account from your `.env`.
 
 **Or run everything with Docker:**
 
