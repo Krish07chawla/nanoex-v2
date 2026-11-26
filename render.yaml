@@ -1,0 +1,37 @@
+# Render "Blueprint": tells Render how to run the app.
+# Steps are in docs/DEPLOYMENT.md.
+
+services:
+  - type: web
+    name: nanoex
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: nanoex-db
+          property: connectionString
+      - key: JWT_SECRET
+        generateValue: true
+      - key: ADMIN_EMAIL
+        value: admin@nanoex.in
+      - key: ADMIN_PASSWORD
+        sync: false   # you type this in the Render page, it is not stored in Git
+      - key: XAI_API_KEY
+        sync: false   # your Grok key, typed in the Render page (optional)
+      - key: MARKET_PROVIDER
+        value: yahoo
+      - key: TRADING_HOURS
+        value: always   # "market" = outside NSE hours orders wait as AMO
+      - key: ALLOW_SELF_REGISTER
+        value: "false"  # only the admin creates student and trader accounts
+      - key: REQUIRE_TRADER_APPROVAL
+        value: "true"   # only used if ALLOW_SELF_REGISTER is "true"
+      - key: SEED_DEMO
+        value: "false"  # "true" creates demo accounts (password Demo1234) at start-up
+
+databases:
+  - name: nanoex-db
+    plan: free
